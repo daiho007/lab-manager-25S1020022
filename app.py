@@ -1,4 +1,13 @@
 
+def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
+    for tb in thiet_bi:
+        if tb["ma"] == ma_tb:
+            tb["nguoi_muon"] = ma_sv
+            tb["so_ngay"] = so_ngay
+            return True
+
+    return False
+
 def tra_thiet_bi(ma_tb, so_ngay_giu):
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
@@ -27,4 +36,5 @@ def xem_dang_muon():
             so_luong += 1
 
     return so_luong
+
 
