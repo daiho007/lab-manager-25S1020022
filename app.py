@@ -1,4 +1,13 @@
+<<<<<<< HEAD
 
+=======
+MUC_PHAT = 3000
+thiet_bi = [
+{"ma": "TB01", "ten": "Máy chiếu", "nguoi_muon": None, "so_ngay": 0},
+{"ma": "TB02", "ten": "Arduino Kit", "nguoi_muon": None, "so_ngay": 0},
+{"ma": "TB03", "ten": "Webcam", "nguoi_muon": None, "so_ngay": 0},
+]
+>>>>>>> 63b56b1 (cập nhật mã nguồn)
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
