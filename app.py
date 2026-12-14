@@ -1,3 +1,4 @@
+
 def tra_thiet_bi(ma_tb, so_ngay_giu):
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
@@ -15,3 +16,15 @@ def tra_thiet_bi(ma_tb, so_ngay_giu):
             return tien_phat
 
     return -1
+
+def xem_dang_muon():
+    so_luong = 0
+    for tb in thiet_bi:
+        if tb["nguoi_muon"] is not None:
+            print(tb["ma"], "-", tb["ten"],
+                  "- Người mượn:", tb["nguoi_muon"],
+                  "- Số ngày mượn:", tb["so_ngay"])
+            so_luong += 1
+
+    return so_luong
+
